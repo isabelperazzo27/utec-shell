@@ -3,3 +3,4 @@
 - `0-alias`: crea un alias llamado `ls` para `rm -f *`.
 - `1-hello_you`: imprime `hello` seguido del nombre del usuario actual.
 - `2-path`: agrega `/action` al final de `PATH`.
+- `3-paths`: cuenta la cantidad de directorios presentes en `PATH`.
