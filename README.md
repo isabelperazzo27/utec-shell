@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Utec Shell Project
 
 Repositorio para los proyectos de shell de UTEC.
@@ -11,3 +12,6 @@ Repositorio para los proyectos de shell de UTEC.
 # utec-shell
 Ejercicios de shell, variables y expansiones en Bash.
 >>>>>>> master
+=======
+# Proyecto Git Intro
+>>>>>>> df82ec3a031b5bbde587ab9ce108401cb6646a07
