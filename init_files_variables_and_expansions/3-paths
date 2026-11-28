@@ -1,2 +1,2 @@
 #!/bin/bash
-set -f; IFS=:; set -- $PATH; echo "$#"
+tr ':' ' ' <<< "$PATH" | wc -w
