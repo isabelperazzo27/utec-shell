@@ -1,2 +1,2 @@
-# Proyecto de Permisos en Shell (UTEC)
-Este repositorio contiene los scripts para el proyecto de gestión de permisos y usuarios en Linux.
+# utec-shell
+Ejercicios de shell, variables y expansiones en Bash.
