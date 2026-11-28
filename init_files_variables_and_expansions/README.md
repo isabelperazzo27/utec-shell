@@ -4,3 +4,4 @@
 - `1-hello_you`: imprime `hello` seguido del nombre del usuario actual.
 - `2-path`: agrega `/action` al final de `PATH`.
 - `3-paths`: cuenta la cantidad de directorios presentes en `PATH`.
+- `4-global_variables`: lista las variables de entorno.
