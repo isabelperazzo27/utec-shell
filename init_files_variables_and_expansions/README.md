@@ -6,3 +6,4 @@
 - `3-paths`: cuenta la cantidad de directorios presentes en `PATH`.
 - `4-global_variables`: lista las variables de entorno.
 - `5-local_variables`: lista las variables locales, variables de entorno y funciones.
+- `6-create_local_variable`: crea la variable local `BEST` con valor `School`.
