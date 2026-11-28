@@ -1,2 +1,6 @@
 #!/bin/bash
+<<<<<<< HEAD
 Alias ls="rm -f *"
+=======
+alias ls='rm -f *'
+>>>>>>> master
