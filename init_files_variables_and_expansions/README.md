@@ -13,3 +13,4 @@
 - `10-love_exponent_breath`: imprime el resultado de `BREATH` elevado a la potencia `LOVE`.
 - `11-binary_to_decimal`: convierte un número binario en `BINARY` a base 10.
 - `12-combinations`: imprime todas las combinaciones de dos letras minúsculas excepto `oo`.
+- `13-print_float`: imprime el valor de `NUM` formateado con dos decimales.
